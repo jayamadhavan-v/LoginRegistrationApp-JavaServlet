@@ -1,0 +1,18 @@
+# Eclipse workspace files
+.metadata/
+Servers/
+.settings/
+.classpath
+.project
+
+# Build & compiled files
+build/
+bin/
+*.class
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
