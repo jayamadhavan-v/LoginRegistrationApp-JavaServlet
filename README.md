@@ -119,7 +119,7 @@ LoginRegistrationApp
 
 ## 👤 Author
 
-Madhavan   
+Jayamadhavan   
 Final Year Student | Aspiring Java Full Stack Developer
 
 ## ⭐ Support
