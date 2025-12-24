@@ -1,3 +1,4 @@
+
 # 🔐 Java Servlet Login & Registration System
 
 A simple and secure **Login & Registration web application** built using **Java Servlets**, **JSP**, **JDBC**, **MySQL**, and **Apache Tomcat**.  
@@ -124,3 +125,4 @@ Final Year Student | Aspiring Java Full Stack Developer
 ## ⭐ Support
 
 If you like this project, please give it a ⭐ on GitHub — it really motivates me to build more projects!
+
